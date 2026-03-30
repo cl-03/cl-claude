@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(where sbcl:*)",
+      "Bash(where wsbcl:*)",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri 'https://beta.quicklisp.org/quicklisp.lisp' -OutFile 'D:/quicklisp.lisp'\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path D:\\\\ -Filter 'quicklisp*' -Recurse -ErrorAction SilentlyContinue -Depth 2 | Select-Object -First 5 -ExpandProperty FullName\")",
+      "Bash(D:/SBCL/sbcl --script \"D:/Claude/cl-claude/load-and-run.lisp\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path D:\\\\ -Filter 'setup.lisp' -Recurse -ErrorAction SilentlyContinue -Depth 3 | Select-Object -ExpandProperty FullName\")",
+      "Bash(D:/SBCL/sbcl --script \"D:/Claude/cl-claude/install-deps.lisp\")",
+      "Bash(powershell -Command \"D:/SBCL/sbcl --noinform --norc --eval ''\\(load #P\"\"C:/Users/Administrator/quicklisp/setup.lisp\"\"\\)'' --eval ''\\(ql:quickload :cl-readline\\)'' --eval ''\\(sb-ext:quit\\)''\")",
+      "Bash(D:/SBCL/sbcl --noinform --norc --eval \"\\(load #P\\\\\"C:/Users/Administrator/quicklisp/setup.lisp\\\\\"\\)\" --eval \"\\(ql:quickload :cl-readline\\)\" --eval \"\\(sb-ext:quit\\)\")",
+      "Bash(D:/SBCL/sbcl --noinform --norc --eval \"\\(load #P\\\\\"C:/Users/Administrator/quicklisp/setup.lisp\\\\\"\\)\" --eval \"\\(ql:quickload :cl-readline\\)\" --eval \"\\(asdf:find-system :cl-readline\\)\" --eval \"\\(sb-ext:quit\\)\")",
+      "Bash(D:/SBCL/sbcl --noinform --norc --eval \"\\(load #P\\\\\"C:/Users/Administrator/quicklisp/setup.lisp\\\\\"\\)\" --eval \"\\(pushnew #P\\\\\"D:/Claude/cl-claude/\\\\\" asdf:*central-registry* :test 'equal\\)\" --eval \"\\(ql:quickload '\\(:dexador :jonathan :cl-fad :bordeaux-threads :lparallel :log4cl :fiveam :uiop :alexandria\\) :prompt nil\\)\" --eval \"\\(asdf:load-system :cl-claude\\)\" --eval \"\\(format t \\\\\"~%CL-CLAUDE loaded successfully!~%\\\\\"\\)\" --eval \"\\(sb-ext:quit\\)\")"
+    ]
+  }
+}

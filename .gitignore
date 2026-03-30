@@ -1,0 +1,30 @@
+# Quicklisp
+quicklisp/
+
+# SBCL
+sbcl*
+
+# Emacs
+*~
+\#*\#
+*.elc
+
+# Compiled Lisp files
+*.fasl
+*.lib
+*.nib
+*.dfasl
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local config
+.cl-claude-history.txt
+
+# Editor backups
+*~
+\#*
